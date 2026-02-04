@@ -4,7 +4,7 @@ Welcome to the Video Streaming Service documentation wiki.
 
 ## Architecture & Design
 
-- [System-Architecture](System-Architecture) - High-level component diagram and system overview
+- [[System Architecture]] - High-level component diagram and system overview
 - [Package Structure](Package-Structure) - Backend package organization and responsibilities
 - [Data Flow Diagrams](Data-Flow-Diagrams) - Detailed operation flows (upload, playback, processing)
 - [Database Schema](Database-Schema) - Entity relationship diagram and table definitions
